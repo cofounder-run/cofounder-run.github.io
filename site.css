@@ -38,17 +38,7 @@ p { margin: 0 0 24px; color: var(--muted); font-size: 1.125rem; line-height: 1.6
 .home h1 { max-width: 16ch; }
 .home h1 .no-wrap { white-space: nowrap; }
 .home .lead { max-width: 49ch; text-wrap: pretty; }
-.work-example { max-width: 41rem; margin-top: 32px; padding: 18px 20px; border: 1px solid var(--line); border-radius: 16px; background: var(--panel); }
-.work-example h2 { font-size: 1.25rem; }
-.work-example p, .work-example ul, .work-example ol { margin: 0 0 8px; font-size: 1rem; line-height: 1.5; }
-.work-example strong { color: var(--text); font-weight: 600; }
-.work-example ul, .work-example ol { margin-bottom: 0; padding-left: 1.2em; }
-.work-example li span { color: var(--muted); }
-.work-example details { margin-top: 10px; }
-.work-example summary { width: fit-content; padding-block: 4px; cursor: pointer; color: var(--muted); font-size: .9375rem; }
-.work-example ol { margin-top: 8px; color: var(--muted); }
-.waitlist { max-width: 35rem; margin-top: 28px; scroll-margin-top: 24px; }
-.waitlist > p { margin-bottom: 14px; font-size: .9375rem; }
+.waitlist { max-width: 35rem; margin-top: 32px; scroll-margin-top: 24px; }
 label { display: block; margin-bottom: 10px; font-size: .9375rem; color: var(--muted); }
 .fields { display: flex; gap: 10px; }
 input { flex: 1; min-width: 0; min-height: 48px; padding: 10px 16px; border: 1px solid #6b6b6b; border-radius: 999px; background: var(--panel); color: var(--text); font: inherit; }
@@ -69,14 +59,6 @@ button { cursor: pointer; }
 .quote figcaption { margin-top: 8px; color: var(--muted); font-size: .9375rem; line-height: 1.5; }
 .details { border-top: 1px solid var(--line); margin-top: 54px; padding-top: 32px; }
 .details p:last-child { margin-bottom: 0; }
-
-@media (min-width: 1024px) {
-  .home { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .86fr); column-gap: clamp(32px, 5vw, 72px); }
-  .home h1 { grid-column: 1 / -1; }
-  .home .lead { grid-area: 2 / 1; margin-bottom: 0; }
-  .work-example { grid-area: 2 / 2 / span 2; align-self: start; margin-top: 0; }
-  .waitlist { grid-area: 3 / 1; }
-}
 
 @media (max-width: 600px) {
   .page { width: calc(100% - 40px); }
