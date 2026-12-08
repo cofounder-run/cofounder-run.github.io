@@ -25,20 +25,41 @@
     <main class="home">
       <h1>Build your <span class="no-wrap">AI-native</span> company.</h1>
       <p class="lead">We’re building a workspace where you can create AI cofounders, give each one a role, and work together across product, growth, and operations from day one.</p>
-      <form id="waitlist">
-        <label for="contact">Email</label>
-        <div class="fields">
-          <input id="contact" name="email" type="email" autocomplete="email" placeholder="you@company.com" maxlength="254" required>
-          <button class="button" type="submit">Join early access</button>
-        </div>
-      </form>
-      <p id="msg" class="status" role="status" aria-live="polite"></p>
-      <noscript><p class="note">Enable JavaScript to join early access.</p></noscript>
+      <section class="work-example" aria-labelledby="example-title">
+        <h2 id="example-title">From interviews to a product decision</h2>
+        <p><strong>Example request</strong> “Read these customer interview notes and tell me what keeps coming up.”</p>
+        <p><strong>Research cofounder</strong> “Start with reusable templates. Two customers rebuilt the same setup for every project.”</p>
+        <ul aria-label="Findings from the example notes">
+          <li>Repeated setup <span>· notes 1 and 3</span></li>
+          <li>Unclear ownership <span>· notes 2 and 3</span></li>
+          <li>Manual status updates <span>· notes 1 and 2</span></li>
+        </ul>
+        <details>
+          <summary>Read the sample notes</summary>
+          <ol>
+            <li>“I copy the same checklist into every new project. On Fridays I check each task and post an update.”</li>
+            <li>“I ask in chat who owns the next step. Then I write up where things stand for the team.”</li>
+            <li>“We set up every project from scratch. I usually have to ask who’s taking the first task.”</li>
+          </ol>
+        </details>
+      </section>
+      <section id="waitlist" class="waitlist" aria-label="Early access">
+        <p id="waitlist-summary">Early access starts with a private chat with your AI cofounder and a cloud computer that keeps your files. We’ll email you when we can invite you.</p>
+        <form id="waitlist-form" method="post" hidden>
+          <label for="contact">Email</label>
+          <div class="fields">
+            <input id="contact" name="email" type="email" autocomplete="email" placeholder="you@company.com" maxlength="254" aria-describedby="waitlist-summary" required>
+            <button class="button" type="submit">Request early access</button>
+          </div>
+        </form>
+        <p id="msg" class="status" role="status"></p>
+        <noscript><p class="note">Enable JavaScript to request early access.</p></noscript>
+      </section>
     </main>
   </div>
   <script>
 const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbw5vAZ-trf_PnWZBCLPT8Woqt0meTefRB-cPBTDlJXpu44S6zq0vKsgTCgfkJC-w2YN/exec';
-const form = document.getElementById('waitlist');
+const form = document.getElementById('waitlist-form');
 form.addEventListener('submit', async event => {
   event.preventDefault();
   const input = document.getElementById('contact');
@@ -54,13 +75,14 @@ form.addEventListener('submit', async event => {
     if (!response.ok) throw new Error('Request failed');
     const data = await response.json();
     if (data.ok !== true) throw new Error('Request not confirmed');
-    message.dataset.state = 'success'; message.textContent = 'You’re on the list. We’ll email you about access.';
+    message.dataset.state = 'success'; message.textContent = 'You’re on the list. We’ll email you when we can invite you.';
     input.value = ''; button.textContent = 'Request received ✓';
   } catch (error) {
     message.dataset.state = 'error'; message.textContent = 'We couldn’t confirm your request. Please try again.';
     button.disabled = false;
   } finally { clearTimeout(timeout); input.readOnly = false; form.removeAttribute('aria-busy'); }
 });
+form.hidden = false;
   </script>
 </body>
 </html>
