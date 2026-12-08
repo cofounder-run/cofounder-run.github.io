@@ -6,10 +6,10 @@ Apply the lens proportionately. Briefly explain substantive tradeoffs in the exi
 
 ## Landing style and voice
 
-- Keep the homepage in one left-aligned column with generous space around the headline, a single lead paragraph, and the early-access form. Keep `AI-native company.` together on narrow screens. The primary action is **Request early access** across all three pages.
+- Keep the homepage in one left-aligned column with generous space around the headline, a single lead paragraph, and the early-access form. Keep `AI-native company.` together on narrow screens. Use **Request early access** on the homepage, Workspace, and Manifest.
 - Use `site.css` for the shared visual system. Keep the near-black canvas, off-white type, muted secondary text, and white pill buttons. Use the existing system sans stack, fluid medium-weight headings, and comfortable body text. Reserve extra color for form feedback.
 - Write in plain English. Address the founder as “you” and use concrete verbs such as “create,” “give,” and “work.” Use “AI cofounder” for the role. Keep the homepage focused on the company and the work founders do with their cofounders across product, growth, and operations.
-- Give each page a clear job. The homepage states the product direction and invites people to request access. Workspace explains what early access includes. The Manifest speaks about human inspiration and AI execution and carries the Shimon Peres quote. Keep illustrative workflows out of the homepage offer unless the product direction explicitly calls for one.
+- Give each page a clear job. The homepage states the product direction and invites people to request access. Workspace explains what early access includes. The Manifest speaks about human inspiration and AI execution and carries the Shimon Peres quote. Comparison is a reference for studying other agents. Use direct sources, date mobile availability checks, and describe each product on its own terms. Keep illustrative workflows out of the homepage offer unless the product direction explicitly calls for one.
 
 Use this approved headline and lead on the homepage.
 

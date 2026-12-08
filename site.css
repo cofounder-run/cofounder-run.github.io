@@ -60,6 +60,22 @@ button { cursor: pointer; }
 .details { border-top: 1px solid var(--line); margin-top: 54px; padding-top: 32px; }
 .details p:last-child { margin-bottom: 0; }
 
+.comparison-index { display: block; margin-bottom: 48px; }
+.comparison-index h2, .comparison-index h3 { margin: 0 0 8px; color: var(--text); font-weight: 500; }
+.comparison-index h2 { font-size: 1.25rem; }
+.comparison-index h3 { font-size: 1rem; }
+.comparison-index p { margin-bottom: 8px; color: var(--text); font-size: 1rem; }
+.comparison-index a { text-decoration: underline; }
+.comparison-index ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 16px; max-width: 32rem; margin: 0 0 16px; padding: 0; list-style: none; }
+.comparison-entry { border-top: 1px solid var(--line); margin-bottom: 32px; padding-top: 24px; }
+.comparison :is(h2, h3)[id] { scroll-margin-top: 24px; }
+.comparison p { margin-bottom: 12px; }
+.comparison-summary { color: var(--text); }
+.comparison .comparison-links, .comparison .comparison-note { font-size: .9375rem; }
+.comparison-links a { color: var(--text); }
+.comparison-app { margin-top: 24px; }
+.comparison-app h3 { margin: 0 0 8px; font-size: 1.25rem; font-weight: 500; letter-spacing: -.025em; }
+
 @media (max-width: 600px) {
   .page { width: calc(100% - 40px); }
   .site-header { padding-block: 17px; }
