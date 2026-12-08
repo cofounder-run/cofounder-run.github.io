@@ -69,3 +69,7 @@ button { cursor: pointer; }
 @media (max-width: 480px) {
   .fields { flex-direction: column; }
 }
+
+@media (max-width: 360px) {
+  h1 { font-size: clamp(2.125rem, 11vw, 2.5rem); }
+}
