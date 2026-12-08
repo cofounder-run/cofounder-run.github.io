@@ -24,6 +24,7 @@ a { color: inherit; text-underline-offset: .24em; }
 nav { display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: .9375rem; }
 nav a { display: inline-block; padding-block: 7px; text-decoration: none; }
 nav a:hover { color: var(--text); }
+.site-header [aria-current="page"] { color: var(--text); text-decoration: underline; }
 
 main { padding-block: clamp(56px, 10vw, 130px) 72px; }
 h1, h2 { font-weight: 500; }
@@ -78,8 +79,8 @@ button { cursor: pointer; }
 
 @media (max-width: 600px) {
   .page { width: calc(100% - 40px); }
-  .site-header { padding-block: 17px; }
-  nav { gap: 8px 15px; }
+  .site-header { column-gap: 10px; padding-block: 17px; }
+  nav { gap: 8px 10px; }
 }
 
 @media (max-width: 480px) {
