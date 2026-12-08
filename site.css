@@ -36,6 +36,7 @@ p { margin: 0 0 24px; color: var(--muted); font-size: 1.125rem; line-height: 1.6
 .button:disabled { opacity: .6; cursor: default; }
 
 .home h1 { max-width: 16ch; }
+.home h1 .no-wrap { white-space: nowrap; }
 .home .lead { max-width: 49ch; text-wrap: pretty; }
 form { max-width: 32rem; margin-top: 40px; }
 label { display: block; margin-bottom: 10px; font-size: .9375rem; color: var(--muted); }
