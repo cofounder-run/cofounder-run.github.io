@@ -8,18 +8,14 @@ Landing page for **cofounder.run** — the AI-native operating system for buildi
 
 ## Architecture
 
-Single-file static site: `index.html` with inline CSS and minimal inline JS. No dependencies, no build step. Deployment is automatic via GitHub Pages on push to `main`.
+The homepage, Workspace, and Manifest are static HTML pages that share `site.css`. The homepage has a small inline script for the waitlist. GitHub Pages publishes the site on push to `main`.
 
 The waitlist form in `index.html` posts to a Google Apps Script web app endpoint. The backend code lives in `apps-script/Code.gs` (deployed separately via Google Apps Script, not via GitHub Pages). It saves emails to a Google Sheet and sends Telegram notifications.
 
 ## Development
 
-No build or test commands — open `index.html` in a browser to preview. To deploy, push to `main`.
+Run `python3 -m http.server 8000` from the landing repository to preview the pages and their root-relative links and styles.
 
 ## Design Conventions
 
-- Strict monochrome: black `#050505` background, white `#f5f5f5` text, gray `#8f8f98` accents — no color hues anywhere
-- The accent is white itself: white button, white focus ring, white ::selection
-- Fluid typography using `clamp()` for responsive sizing
-- System font stack (`-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif`)
-- One screen = one offer: headline, description, scannable facts, price, one form. Minimal and quiet.
+Follow the [landing style and voice in AGENTS.md](AGENTS.md#landing-style-and-voice).
